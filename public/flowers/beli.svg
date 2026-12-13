@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <path d="M110 194c5-54 25-89 66-126M110 194c-7-52-27-83-68-112" stroke="#748B6D" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#FFFEF8" stroke="#E9DFD2" stroke-width="1.5">
+    <g transform="translate(68 75)"><ellipse cy="-13" rx="8" ry="15"/><ellipse cx="13" rx="8" ry="15" transform="rotate(90 13 0)"/><ellipse cy="13" rx="8" ry="15"/><ellipse cx="-13" rx="8" ry="15" transform="rotate(90 -13 0)"/><circle r="5" fill="#E9D8A9"/></g>
+    <g transform="translate(145 63)"><ellipse cy="-13" rx="8" ry="15"/><ellipse cx="13" rx="8" ry="15" transform="rotate(90 13 0)"/><ellipse cy="13" rx="8" ry="15"/><ellipse cx="-13" rx="8" ry="15" transform="rotate(90 -13 0)"/><circle r="5" fill="#E9D8A9"/></g>
+    <g transform="translate(112 128)"><ellipse cy="-13" rx="8" ry="15"/><ellipse cx="13" rx="8" ry="15" transform="rotate(90 13 0)"/><ellipse cy="13" rx="8" ry="15"/><ellipse cx="-13" rx="8" ry="15" transform="rotate(90 -13 0)"/><circle r="5" fill="#E9D8A9"/></g>
+  </g>
+  <path d="M108 155c-34-21-48-8-29 15 13 10 23-1 29-15ZM114 169c35-23 48-8 28 15-14 9-23-2-28-15Z" fill="#7D9673"/>
+</svg>
